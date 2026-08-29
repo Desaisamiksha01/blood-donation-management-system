@@ -1,0 +1,11 @@
+{
+  "appId": "com.bloodconnect.app",
+  "appName": "BloodConnect",
+  "webDir": "www",
+  "server": {
+    "cleartext": true,
+    "allowNavigation": [
+      "*"
+    ]
+  }
+}
