@@ -552,7 +552,7 @@ The donor matching and eligibility information should not be treated as medical 
 
 Samiksha Desai
 
-Computer Engineering Student
+Information Technology Engineering Student
 
 GitHub:
 https://github.com/Desaisamiksha01
